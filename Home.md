@@ -7,6 +7,7 @@ things that are not done:
  - you can click off the menu
  - build menu is unnecessary
  - train unit button is unnecessary 
+ - the building ghost is not the same shape as the building
 
 things that are maybe done:
  - red fighter wont attack things (done maybe?) (semi done at least)

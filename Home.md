@@ -3,7 +3,7 @@ Welcome to the capstone-rts wiki!
 things that are not done:
  - you should probably only be able to build near another building
  - make the enemy units have health bars
- - enemies upgrade barracks
+ - enemies do research
  - you can click off the menu
  - build menu is unnecessary
  - train unit button is unnecessary 

@@ -13,8 +13,8 @@ things that are maybe done:
  - getting resources that aren't there (done???)
  - make sure red player fighting units are all good (they are probably not) (done maybe?)
  - enemies do research
+ - researching should take resources (done?)
 
 things that are done:
  - blue fighters only attack capitol but they should attack everything (done)
  - make the different types of fighters have different stats (done)
- - researching should take resources (done)

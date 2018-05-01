@@ -1,11 +1,19 @@
 Welcome to the capstone-rts wiki!
 
- - researching should take resources (done)
- - getting resources that aren't there (done???)
+things that are not done
  - you should probably only be able to build near another building
- - make sure red player fighting units are all good (they are probably not) (done maybe?)
- - make the different types of fighters have different stats (done)
  - make the enemy units have health bars
  - enemies upgrade barracks
+ - you can click off the menu
+ - build menu is unnecessary
+ - train unit button is unnecessary 
+
+things that are maybe done
  - red fighter wont attack things (done maybe?) (semi done at least)
+ - getting resources that aren't there (done???)
+ - make sure red player fighting units are all good (they are probably not) (done maybe?)
+
+things that are done
  - blue fighters only attack capitol but they should attack everything (done)
+ - make the different types of fighters have different stats (done)
+ - researching should take resources (done)

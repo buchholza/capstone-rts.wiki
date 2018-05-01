@@ -6,12 +6,12 @@ things that are not done:
  - build menu is unnecessary
  - train unit button is unnecessary 
  - the building ghost is not the same shape as the building
+ - researching should take resources (done?) (no)
 
 things that are maybe done:
  - red fighter wont attack things (done maybe?) (semi done at least)
  - make sure red player fighting units are all good (they are probably not) (done maybe?)
  - enemies do research
- - researching should take resources (done?)
 
 things im pretty sure are done:
  - getting resources that aren't there (done???)

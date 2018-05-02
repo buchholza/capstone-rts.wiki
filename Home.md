@@ -7,6 +7,8 @@ things that are not done:
  - train unit button is unnecessary 
  - the building ghost is not the same shape as the building
  - researching should take resources (done?) (no)
+ - i also kinda want to make the health bars different colors
+ - also theres a thing where you cant upgrade barracks but theres still a button to do that 
 
 things that are maybe done:
  - red fighter wont attack things (done maybe?) (semi done at least)

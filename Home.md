@@ -2,16 +2,16 @@ Welcome to the capstone-rts wiki!
 
 things that are not done:
  - you can click off the menu
- - build menu is unnecessary
  - the building ghost is not the same shape as the building
  - also theres a thing where you cant upgrade barracks but theres still a button to do that 
- - killing a red guy crashes the game
 
 things that are maybe done:
  - enemies do research
  - researching should take resources (done?) (no) (or wait maybe it does work?)
 
 things that are done:
+ - build menu is unnecessary
+ - killing a red guy crashes the game
  - make the enemy units have health bars
  - getting resources that aren't there (done???)
  - red fighter wont attack things (done maybe?) (semi done at least)
